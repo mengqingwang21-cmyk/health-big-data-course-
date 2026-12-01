@@ -8,7 +8,8 @@
 
 - `slides/overfitting-pbl-questions.pptx`：课堂启动课件（19 页），概念页与探究问题交替展开。由 `scripts/build_slides.py` 生成（需要 python-pptx）。
 - `student-worksheet.md`：默认工作单模板，学生可以改写或换成自己的数据。
-- [已完成工作单](worksheet-completed.md)、[论文修订版](论文修订版.md)及 [Word 稿](王梦晴_过拟合与评价偏差_论文修订版.docx)。
+- [已完成工作单](worksheet-completed.md)
+- [王梦晴的论文作业（Word 单栏二次修订版）](王梦晴_过拟合与评价偏差_二次修订版.docx)
 - [实验结果和图表](results/)：保留原作业生成的表格、图稿与分析记录。
 - `workplan.md`：概念与问题对应、与课程大纲的对应、三阶段安排。
 - `experiment-design.md`：E1–E7 的数据、对照和输出文件。
