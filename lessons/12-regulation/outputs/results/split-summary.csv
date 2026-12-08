@@ -1,0 +1,5 @@
+﻿split,n,malignant,benign
+train,341,127,214
+validation,114,43,71
+development,455,170,285
+locked_test,114,42,72
