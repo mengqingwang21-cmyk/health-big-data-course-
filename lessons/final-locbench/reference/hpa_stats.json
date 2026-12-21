@@ -1,0 +1,24 @@
+{
+  "records": 1717,
+  "unique": 1717,
+  "multi": 350,
+  "counts": {
+    "Cytoplasm": 562,
+    "Nucleus": 893,
+    "Cell membrane": 287,
+    "Mitochondrion": 196,
+    "Endoplasmic reticulum": 77,
+    "Lysosome/Vacuole": 2,
+    "Golgi apparatus": 86,
+    "Peroxisome": 7
+  },
+  "lengths": [
+    23.0,
+    170.0,
+    945.5999999999985,
+    4834.0
+  ],
+  "folds": [
+    1717
+  ]
+}

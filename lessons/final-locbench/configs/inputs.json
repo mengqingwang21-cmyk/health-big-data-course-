@@ -1,0 +1,5 @@
+{
+ "train": ["data/train.csv", "https://services.healthtech.dtu.dk/services/DeepLoc-2.0/data/Swissprot_Train_Validation_dataset.csv", "29a07b293fed2994a966b70bdcd6bacc59915b8b01fa200cb2b07d8db18384a2"],
+ "hpa": ["data/hpa.csv", "https://services.healthtech.dtu.dk/services/DeepLoc-2.0/data/hpa_testset.csv", "557553bcd35e3dcb59bbfe90e1fd63341549f0a693c0e725d6c2c8387a463b37"],
+ "model": ["models/esm2_t12_35M_UR50D.pt", "https://dl.fbaipublicfiles.com/fair-esm/models/esm2_t12_35M_UR50D.pt", "7f21e80e61d16a71735163ef555d3009afb0c98da74c48e29df08606973cc55e"]
+}

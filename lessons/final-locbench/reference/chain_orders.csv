@@ -1,0 +1,11 @@
+seed,step_1,step_2,step_3,step_4,step_5,step_6,step_7,step_8,step_9,step_10
+42,Golgi apparatus,Nucleus,Plastid,Cytoplasm,Lysosome/Vacuole,Extracellular,Peroxisome,Mitochondrion,Cell membrane,Endoplasmic reticulum
+43,Cell membrane,Peroxisome,Endoplasmic reticulum,Golgi apparatus,Extracellular,Plastid,Nucleus,Lysosome/Vacuole,Cytoplasm,Mitochondrion
+44,Extracellular,Lysosome/Vacuole,Peroxisome,Cytoplasm,Endoplasmic reticulum,Golgi apparatus,Plastid,Nucleus,Cell membrane,Mitochondrion
+45,Extracellular,Mitochondrion,Nucleus,Golgi apparatus,Peroxisome,Endoplasmic reticulum,Plastid,Lysosome/Vacuole,Cytoplasm,Cell membrane
+46,Lysosome/Vacuole,Cytoplasm,Nucleus,Peroxisome,Endoplasmic reticulum,Cell membrane,Extracellular,Mitochondrion,Golgi apparatus,Plastid
+47,Extracellular,Nucleus,Mitochondrion,Plastid,Cell membrane,Golgi apparatus,Cytoplasm,Peroxisome,Endoplasmic reticulum,Lysosome/Vacuole
+48,Lysosome/Vacuole,Plastid,Extracellular,Endoplasmic reticulum,Peroxisome,Golgi apparatus,Mitochondrion,Nucleus,Cell membrane,Cytoplasm
+49,Peroxisome,Cytoplasm,Cell membrane,Nucleus,Lysosome/Vacuole,Extracellular,Mitochondrion,Endoplasmic reticulum,Plastid,Golgi apparatus
+50,Lysosome/Vacuole,Golgi apparatus,Endoplasmic reticulum,Extracellular,Mitochondrion,Nucleus,Plastid,Cell membrane,Peroxisome,Cytoplasm
+51,Cell membrane,Mitochondrion,Extracellular,Endoplasmic reticulum,Lysosome/Vacuole,Golgi apparatus,Nucleus,Cytoplasm,Plastid,Peroxisome

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+embeddings/
+logs/
+models/
+results/
+cache/
+paper/
+dist/
+*.zip
+*.joblib
+*.pt
+.env
+.DS_Store
