@@ -1,5 +1,7 @@
 # LocBench · 蛋白质亚细胞定位多标签分类
 
+[论文 Word](submission/亚细胞定位多标签分类研究_9.0.docx) · [论文 PDF](submission/亚细胞定位多标签分类研究_9.0.pdf) · [课堂汇报 PPT](submission/亚细胞定位_流程讲解版4.0.pptx) · [AI 使用与核验说明](docs/AI_USAGE.md)
+
 给定一条氨基酸序列，能否在减少误报的同时找回多个已知位置？本项目复现课程论文的五组基线，并补充 HPA 对照、分类链数量消融与阈值敏感性分析。
 
 [实验设计与结果](docs/experiments.md) · [参考输出](reference/) · [数据与权重校验值](configs/inputs.json)
