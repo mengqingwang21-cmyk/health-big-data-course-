@@ -1,4 +1,4 @@
-# 第 12 讲：正则化与验证策略
+# 第十一章　正则化与验证策略（原课件第 12 讲）
 
 ## 项目简介
 
@@ -8,9 +8,9 @@
 
 默认数据为 **Breast Cancer Wisconsin (Diagnostic, WDBC)**：569 条样本、30 个连续特征，其中恶性 212 条、良性 357 条。数据 CSV 来自本机课程仓库：
 
-`../11-overfitting/data/wdbc.csv`
+`../10-欠拟合与过拟合/data/wdbc.csv`
 
-该 CSV 的 `malignant` 列以 `1` 表示恶性、`0` 表示良性；`sample_id` 和已有的 `split` 列仅用于标识/课程记录，不作为模型特征。第 12 讲脚本重新按标签分层划分数据，使用随机种子 42：训练集 341 条、验证集 114 条、锁定测试集 114 条。数据集的来源、字段和许可说明见课程仓库中的 `11-overfitting/data/README.md`。它是公开教学数据，不代表医院外部验证数据。
+该 CSV 的 `malignant` 列以 `1` 表示恶性、`0` 表示良性；`sample_id` 和已有的 `split` 列仅用于标识/课程记录，不作为模型特征。第 12 讲脚本重新按标签分层划分数据，使用随机种子 42：训练集 341 条、验证集 114 条、锁定测试集 114 条。数据集的来源、字段和许可说明见课程仓库中的 `10-欠拟合与过拟合/data/README.md`。它是公开教学数据，不代表医院外部验证数据。
 
 **注意：压缩包单独解压时不包含上述 CSV，也不包含相邻的 `github-course-harness` 目录。** 若运行时提示找不到文件，请先取得课程仓库中的 `wdbc.csv`，然后在项目目录用 `--data` 指定它的实际位置；不要将个人或受限患者数据放入公开仓库。
 
@@ -43,7 +43,7 @@ python -m venv .venv
 确保取得 WDBC CSV 后，先将下方路径替换成文件的实际位置。若课程仓库按默认相邻目录存放，则可以省略 `--data` 参数。
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 scripts/run_experiments.py --data "..\11-overfitting\data\wdbc.csv"
+.\.venv\Scripts\python.exe -X utf8 scripts/run_experiments.py --data "..\10-欠拟合与过拟合\data\wdbc.csv"
 ```
 
 默认运行全部 E1、E2、E3，结果写入 `outputs/results/`。单独运行某项实验：

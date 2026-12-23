@@ -11,7 +11,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 
 OUT = Path(__file__).resolve().parent / "outputs"
-DATA = Path(__file__).resolve().parents[1] / "02-data-understanding/assets/pbl-understanding-data/heart-disease-four-site.csv"
+DATA = Path(__file__).resolve().parents[1] / "02-变量类型与数据理解/assets/pbl-understanding-data/heart-disease-four-site.csv"
 
 def ibeta(a, b, x):
     """Regularized incomplete beta via a continued fraction."""

@@ -4,18 +4,20 @@
 
 ## 课程目录
 
-| 课次/主题 | 仓库位置 | 当前状态 | 已发现的原始材料 |
-| --- | --- | --- | --- |
-| 第5课：多重检验 | `lessons/05-multiple-testing/` | 课件、数据、工作单和 Notebook 已归档；未运行 | `5-multiple-test.zip`、`第五课作业_多重检验校正.docx` |
-| 第6课：朴素贝叶斯 | `lessons/06-naive-bayes/` | 课件、学生数据、工作单和代码已归档；编号待核对 | `6.Naive-Bayes.zip`、`朴素贝叶斯.docx` |
-| 第7课：线性模型 | `lessons/07-linear-models/` | 课件、数据、工作单和 Notebook 已归档；编号待核对 | `7. Linear-models.zip`、`Linear-models-作业/` |
-| 第9课：Ensemble 压缩包 | `lessons/09-ensemble-archive-pending-review/` | 课件、学生数据、工作单和脚本已归档；与第10课关系待核对 | `9. Ensemble.zip` |
-| 第9课：SVM | `lessons/09-svm-pending-review/` | 课件、学生数据、工作单和代码已归档；编号待核对 | `9. SVM.zip`、SVM课件及作业文件 |
-| Ensemble 作业样板 | `lessons/10-ensemble/` | 已整理第一份课程样板 | 当前 `10. Ensemble/` 项目 |
-| 第11课：欠拟合与过拟合 | [课次目录](lessons/11-overfitting/) · [整课压缩包](lessons/11-overfitting.zip) | 课件、数据、实验代码、已有结果及论文已归档 | `11. Over-fitting/` |
-| 期末项目：蛋白质亚细胞定位多标签分类 | [LocBench](lessons/final-locbench/) · [实验结果](lessons/final-locbench/docs/experiments.md) | 已完成五折验证、HPA 对照、链数消融与阈值分析 | 源码、复现说明、汇总表与图 |
+按课程平台的作业顺序排列。原始课件的讲次与平台章次有差异，目录采用平台章次。
 
-现有材料中同时出现 `9. Ensemble.zip` 和 `10. Ensemble/`。在核对材料内容前，暂时分别记录。其他课程的 `slides/`、`data/`、`homework/`、`notebooks/` 与 `scripts/` 保存从对应课程压缩包中摘出的课件、学生数据、工作单和实际代码；这些 Notebook/脚本尚未运行，且未生成新的结果或研究报告。细节见各课 README。
+| 平台章节 | 作业 | 主题与入口 |
+| --- | --- | --- |
+| 第 2 章 | 9.16 课堂作业 | [变量类型与数据理解](lessons/02-变量类型与数据理解/) |
+| 第 4 章 | 第四课作业 | [统计检验](lessons/04-统计检验/) |
+| 第 5 章 | 第五课作业 | [多重检验](lessons/05-多重检验/) |
+| 第 6 章 | 第六课作业 naive bayes | [朴素贝叶斯](lessons/06-朴素贝叶斯/) |
+| 第 7 章 | 线性模型作业 | [线性模型](lessons/07-线性模型/) |
+| 第 8 章 | SVM-worksheet | [SVM](lessons/08-SVM/) |
+| 第 9 章 | 第九课作业，按照顶刊风格完成 worksheet | [集成学习](lessons/09-集成学习/) |
+| 第 10 章 | 完成 worksheet，提交到系统与 Git | [欠拟合与过拟合](lessons/10-欠拟合与过拟合/) |
+| 第 11 章 | 第十一章作业 | [正则化与验证策略](lessons/11-正则化与验证策略/) |
+| 第 12 章 | 课程大作业 | [蛋白质亚细胞定位多标签分类](lessons/final-locbench/) |
 
 ## 目录约定
 
@@ -37,7 +39,7 @@ lessons/<课次-主题>/
 
 ## 当前样板：Ensemble
 
-`lessons/10-ensemble/` 使用原课程划分中的学生训练集和验证集，包含课件、作业、实验脚本、结果、研究报告、论文、可编辑汇报、A—H 工作单和 AI 对话整理记录。其 `README.md` 提供本课导航与运行说明。虚拟环境、教师文件、锁定测试标签和模型缓存没有复制到课程仓库。
+`lessons/09-集成学习/` 使用原课程划分中的学生训练集和验证集，包含课件、作业、实验脚本、结果、研究报告、论文、可编辑汇报、A—H 工作单和 AI 对话整理记录。其 `README.md` 提供本课导航与运行说明。虚拟环境、教师文件、锁定测试标签和模型缓存没有复制到课程仓库。
 
 ## 开始与验收
 

@@ -16,7 +16,7 @@ from sklearn.preprocessing import StandardScaler
 
 
 COURSE = Path(__file__).resolve().parents[1]
-WDBC = COURSE.parent / '11-overfitting' / 'data' / 'wdbc.csv'
+WDBC = COURSE.parent / '10-欠拟合与过拟合' / 'data' / 'wdbc.csv'
 SEED = 42
 THRESHOLD = 0.5
 RATIOS = {'L1': 1.0, 'L2': 0.0, 'Elastic Net': 0.5}
